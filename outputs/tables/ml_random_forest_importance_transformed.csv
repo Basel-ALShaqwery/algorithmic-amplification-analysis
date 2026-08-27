@@ -1,0 +1,12 @@
+﻿transformed_feature,tree_importance
+num__algorithmic_repeat,0.2627413050433723
+num__usage_time_score,0.11883554204791406
+num__algorithmic_match,0.10998484772340575
+num__emotional_frequency_score,0.10862595248177008
+num__algorithmic_adaptive,0.09419109687476017
+num__age_score,0.08788577929696288
+cat__gender_Male,0.06402103228935065
+cat__gender_Female,0.06381047949419227
+cat__disturbing_live_No,0.04353820777798374
+cat__disturbing_live_Yes,0.03647882445228827
+cat__disturbing_live_Prefer not to say,0.00988693251799988

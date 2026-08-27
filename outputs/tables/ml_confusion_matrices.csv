@@ -1,0 +1,13 @@
+﻿model,actual,predicted,n
+Logistic regression,0,0,10
+Logistic regression,0,1,12
+Logistic regression,1,0,11
+Logistic regression,1,1,8
+K-nearest neighbors,0,0,11
+K-nearest neighbors,0,1,11
+K-nearest neighbors,1,0,14
+K-nearest neighbors,1,1,5
+Random forest,0,0,11
+Random forest,0,1,11
+Random forest,1,0,10
+Random forest,1,1,9

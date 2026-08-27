@@ -1,0 +1,15 @@
+﻿variable,expected_min,expected_max,numeric_n,observed_min,observed_max,invalid_n
+mh_low_interest,0,3,135,0.0,3.0,0
+mh_sad,0,3,135,0.0,3.0,0
+mh_anxious,0,3,135,0.0,3.0,0
+mh_worry,0,3,135,0.0,3.0,0
+mh_energy,0,3,135,0.0,3.0,0
+mh_concentrate,0,3,135,0.0,3.0,0
+algorithmic_match,1,5,135,1.0,5.0,0
+algorithmic_adaptive,1,5,135,1.0,5.0,0
+algorithmic_repeat,1,5,135,1.0,5.0,0
+compare_online,1,5,135,1.0,5.0,0
+stress,1,5,135,1.0,5.0,0
+scroll_uncomfortable,1,5,135,1.0,5.0,0
+sleep,1,5,134,1.0,5.0,0
+reduce_fail,1,5,134,1.0,5.0,0

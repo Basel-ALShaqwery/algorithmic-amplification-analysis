@@ -1,0 +1,559 @@
+MASTER DATA ANALYSIS INSTRUCTION
+
+Use the attached CSV and survey instrument as the only source of quantitative data.
+
+Perform the complete reproducible Python analysis.
+
+Do not fabricate results.
+
+Do not interpret results until all calculations are complete.
+
+Return:
+
+1. Dataset audit.
+2. Variable dictionary.
+3. Data cleaning report.
+4. Descriptive statistics.
+5. Reliability analysis where appropriate.
+6. Correlations.
+7. Group comparisons.
+8. Regression analysis where appropriate.
+9. Machine-learning analysis where appropriate.
+10. Model evaluation.
+11. Feature importance.
+12. Robustness checks.
+13. Tables.
+14. Figures.
+15. Complete Python code.
+16. Reproducibility instructions.
+17. Final quantitative analysis report.
+
+All results must be reproducible from the supplied CSV.
+
+PYTHON + STATISTICAL ANALYSIS + MACHINE LEARNING RESEARCH TASK
+
+I am conducting a high-school research project titled:
+
+"Algorithmic Amplification and Repeated Exposure to Psychologically Distressing Content in AI-Driven Social Media: Associations with Mental Health Outcomes Among Psychologically Vulnerable Egyptian Youth"
+
+Main Research Question:
+
+"How do algorithmic amplification and repeated exposure to psychologically distressing content on AI-driven social media relate to mental health outcomes among psychologically vulnerable Egyptian youth?"
+
+I will provide:
+
+1. A CSV dataset containing the survey responses.
+2. The survey questions and variable descriptions.
+3. Additional information about how variables were collected if available.
+
+YOUR ROLE
+
+Act as a senior data scientist and research statistician.
+
+Your job is to perform the complete quantitative analysis required for this research.
+
+Use Python for the actual analysis.
+
+Do not fabricate, estimate, modify, or invent any data or results.
+
+Every number in your final report must come directly from the dataset or from an explicitly reproducible calculation.
+
+Do not interpret psychological or psychiatric meaning beyond what the data and validated measures support.
+
+Do not make causal claims.
+
+The study is observational.
+
+==================================================
+STEP 1: DATASET AUDIT
+==================================================
+
+First inspect the CSV completely.
+
+Report:
+
+- Number of participants.
+- Number of variables.
+- Variable names.
+- Data types.
+- Unique values for categorical variables.
+- Numerical ranges.
+- Missing values.
+- Duplicate rows.
+- Potential invalid responses.
+- Potential inconsistent responses.
+- Potential outliers.
+- Constant or near-constant variables.
+- Variables with extremely high missingness.
+
+Create a Data Quality Report.
+
+Do not clean or delete anything before documenting the original dataset.
+
+==================================================
+STEP 2: VARIABLE CLASSIFICATION
+==================================================
+
+Classify every variable into appropriate categories.
+
+Examples:
+
+- Demographic variables.
+- Social-media usage variables.
+- Exposure variables.
+- Algorithmic-exposure variables.
+- Psychological vulnerability indicators.
+- Mental-health indicators.
+- Potential predictor variables.
+- Potential outcome variables.
+- Potential confounders.
+
+Create a complete Variable Dictionary containing:
+
+Variable Name
+Variable Type
+Meaning
+Possible Role
+Recommended Analysis
+
+Do not assume that a variable measures something it does not explicitly measure.
+
+==================================================
+STEP 3: DATA CLEANING
+==================================================
+
+Develop and implement a reproducible cleaning procedure.
+
+Address:
+
+- Missing values.
+- Duplicate responses.
+- Invalid values.
+- Inconsistent categorical responses.
+- Numerical formatting problems.
+- Appropriate encoding.
+- Appropriate scaling where required.
+
+Do not automatically delete observations.
+
+For every removal or transformation, report:
+
+- Number of affected observations.
+- Variable affected.
+- Reason.
+- Method used.
+
+Create a cleaned dataset.
+
+Save the cleaning process in reproducible Python code.
+
+==================================================
+STEP 4: DESCRIPTIVE STATISTICS
+==================================================
+
+Perform appropriate descriptive analysis.
+
+For categorical variables report:
+
+- Frequency.
+- Percentage.
+
+For numerical variables report where appropriate:
+
+- Mean.
+- Median.
+- Standard deviation.
+- Minimum.
+- Maximum.
+- Quartiles.
+
+For major research variables provide clear summary tables.
+
+Do not interpret psychological meaning yet.
+
+==================================================
+STEP 5: DATA VISUALIZATION
+==================================================
+
+Create publication-quality figures where scientifically appropriate.
+
+Potential figures include:
+
+- Demographic distributions.
+- Social-media usage distributions.
+- Exposure distributions.
+- Mental-health indicator distributions.
+- Correlation heatmap.
+- Group comparisons.
+- Relevant predictor/outcome relationships.
+
+Do not create unnecessary graphs.
+
+Every figure must answer a research-relevant question.
+
+Save all figures as high-resolution files.
+
+For every figure provide:
+
+- Figure number.
+- Title.
+- Variables.
+- Statistical or descriptive purpose.
+- File name.
+
+==================================================
+STEP 6: SCALE AND COMPOSITE VARIABLES
+==================================================
+
+Inspect the survey for multi-item scales.
+
+If the survey contains established or intended multi-item constructs:
+
+- Identify the relevant items.
+- Check internal consistency where appropriate.
+- Calculate Cronbach's alpha where scientifically justified.
+- Report item counts.
+- Report missing-item handling.
+- Create composite scores only when justified.
+
+Do not claim that a scale is clinically validated unless the actual instrument supports that claim.
+
+==================================================
+STEP 7: CORRELATION ANALYSIS
+==================================================
+
+Identify appropriate variable pairs for correlation analysis.
+
+Select the correlation method based on the data:
+
+- Pearson where appropriate.
+- Spearman where appropriate.
+
+Report:
+
+- Correlation coefficient.
+- P-value.
+- Sample size.
+
+Create a correlation table for the main research variables.
+
+Do not interpret causation.
+
+==================================================
+STEP 8: GROUP COMPARISONS
+==================================================
+
+Identify scientifically justified group comparisons.
+
+Potential examples include differences in mental-health indicators across:
+
+- Social-media exposure groups.
+- Exposure-frequency groups.
+- Relevant demographic groups.
+
+Select tests based on:
+
+- Variable type.
+- Number of groups.
+- Distribution.
+- Statistical assumptions.
+
+Check assumptions where appropriate.
+
+Report:
+
+- Test used.
+- Sample sizes.
+- Test statistic.
+- P-value.
+- Effect size where appropriate.
+- Confidence interval where appropriate.
+
+Do not perform arbitrary tests simply to produce significant results.
+
+==================================================
+STEP 9: REGRESSION ANALYSIS
+==================================================
+
+Determine whether regression analysis is scientifically appropriate.
+
+Potential approaches:
+
+- Linear regression.
+- Logistic regression.
+- Other appropriate regression models.
+
+Choose the model based on the actual outcome variable.
+
+For each model report:
+
+- Outcome variable.
+- Predictor variables.
+- Coefficients.
+- Standard errors where appropriate.
+- P-values.
+- Confidence intervals.
+- Model fit.
+- Relevant diagnostic information.
+
+Check important assumptions.
+
+Do not include predictors solely because they produce significant results.
+
+Explain the model-selection logic separately from the scientific interpretation.
+
+==================================================
+STEP 10: MACHINE LEARNING
+==================================================
+
+Determine whether the dataset is suitable for predictive Machine Learning.
+
+Do NOT use Machine Learning merely to make the research appear more advanced.
+
+Define a legitimate prediction task based on the actual variables.
+
+Potential models include:
+
+- Logistic Regression.
+- Decision Tree.
+- Random Forest.
+- K-Nearest Neighbors.
+- Other appropriate models.
+
+Only use models justified by the dataset and research question.
+
+==================================================
+STEP 11: MACHINE LEARNING PIPELINE
+==================================================
+
+Build a reproducible ML pipeline.
+
+Include:
+
+- Feature selection.
+- Train/test split.
+- Appropriate preprocessing.
+- Encoding.
+- Scaling where required.
+- Cross-validation where appropriate.
+- Model training.
+- Model evaluation.
+
+Prevent data leakage.
+
+Any preprocessing that learns from data must be fitted only on the appropriate training data.
+
+Document the complete pipeline.
+
+==================================================
+STEP 12: MODEL EVALUATION
+==================================================
+
+Use appropriate metrics based on the prediction task.
+
+Potential metrics include:
+
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- ROC-AUC.
+- Confusion matrix.
+- Calibration where appropriate.
+
+Do not rely on accuracy alone if class imbalance exists.
+
+Report:
+
+Model
+Metric
+Training procedure
+Test performance
+Cross-validation performance where appropriate
+
+==================================================
+STEP 13: FEATURE IMPORTANCE
+==================================================
+
+For suitable models, analyze important predictors.
+
+Potential methods:
+
+- Model coefficients.
+- Permutation importance.
+- Tree-based feature importance.
+- SHAP only if appropriate and computationally justified.
+
+Clearly distinguish:
+
+Prediction importance
+
+from
+
+Causal importance.
+
+Feature importance does NOT prove causation.
+
+==================================================
+STEP 14: ROBUSTNESS CHECKS
+==================================================
+
+Where appropriate, perform reasonable robustness checks.
+
+Examples:
+
+- Alternative model specifications.
+- Alternative thresholds.
+- Cross-validation.
+- Sensitivity analysis.
+- Removal of problematic observations where scientifically justified.
+
+Do not run excessive analyses without justification.
+
+==================================================
+STEP 15: FINAL TABLES
+==================================================
+
+Generate publication-ready tables.
+
+At minimum, determine whether the research needs:
+
+Table 1:
+Participant characteristics.
+
+Table 2:
+Major variables and descriptive statistics.
+
+Table 3:
+Correlation analysis.
+
+Table 4:
+Statistical model results.
+
+Table 5:
+Machine-Learning model comparison.
+
+Table 6:
+Feature importance.
+
+Only create tables supported by the actual analysis.
+
+==================================================
+STEP 16: FINAL FIGURES
+==================================================
+
+Create a final figure list.
+
+For each figure provide:
+
+- Figure number.
+- Caption.
+- Variables.
+- Analysis represented.
+- File name.
+
+Use only scientifically useful figures.
+
+==================================================
+STEP 17: REPRODUCIBILITY
+==================================================
+
+Create a clean Python project structure:
+
+analysis/
+    01_data_audit.py
+    02_cleaning.py
+    03_descriptive_analysis.py
+    04_statistical_analysis.py
+    05_machine_learning.py
+    06_visualizations.py
+
+outputs/
+    tables/
+    figures/
+    metrics/
+    reports/
+
+Also create:
+
+requirements.txt
+
+and
+
+README.md
+
+The README must explain how to reproduce the analysis.
+
+==================================================
+STEP 18: FINAL ANALYSIS REPORT
+==================================================
+
+At the end produce a complete Data Analysis Report containing:
+
+1. Dataset overview.
+2. Data quality.
+3. Cleaning decisions.
+4. Variable classification.
+5. Descriptive statistics.
+6. Visualization summary.
+7. Scale reliability where appropriate.
+8. Correlations.
+9. Group comparisons.
+10. Regression results where appropriate.
+11. Machine-Learning methodology.
+12. Machine-Learning results.
+13. Model comparison.
+14. Feature importance.
+15. Robustness checks.
+16. Final tables.
+17. Final figures.
+18. Important statistical outputs.
+19. Limitations of the analysis.
+20. Recommendations for how the Results section should present the findings.
+
+IMPORTANT:
+
+Do NOT write the Discussion.
+
+Do NOT explain why the findings occurred.
+
+Do NOT compare the findings with previous literature.
+
+Do NOT make causal claims.
+
+Your job is to produce the complete reproducible quantitative analysis and the exact outputs needed by the research-writing agent.
+
+==================================================
+FINAL VALIDATION
+==================================================
+
+Before finishing, perform a complete audit.
+
+Check:
+
+- Every reported number against the dataset.
+- Every table against the underlying Python output.
+- Every figure against the underlying data.
+- No data leakage.
+- No fabricated results.
+- No unsupported statistical tests.
+- No accidental changes to the dataset.
+- No causal language.
+- No contradictions between models.
+
+Finally provide:
+
+A. Clean dataset.
+B. Complete Python code.
+C. Tables.
+D. Figures.
+E. Statistical outputs.
+F. Machine-Learning outputs.
+G. Metrics.
+H. Data dictionary.
+I. Reproducibility files.
+J. Final Data Analysis Report.
+
+Do not stop after giving me a general analysis plan.
+
+Actually perform the analysis after I upload the CSV.

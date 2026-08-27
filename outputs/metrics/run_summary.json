@@ -1,0 +1,17 @@
+{
+  "raw_shape": [
+    135,
+    30
+  ],
+  "cleaned_shape": [
+    135,
+    38
+  ],
+  "raw_duplicate_rows": 0,
+  "rows_removed": 0,
+  "extra_column_nonmissing": 1,
+  "regression_n": 118,
+  "ml_n": 135,
+  "ml_positive_rate": 0.4666666666666667,
+  "outputs_root": "/home/ubuntu/algorithmic_amplification_analysis/outputs"
+}

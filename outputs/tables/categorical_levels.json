@@ -1,0 +1,125 @@
+{
+  "age": [
+    "15-17",
+    "18-20",
+    "21-24",
+    "25-30",
+    "Under 15"
+  ],
+  "gender": [
+    "Female",
+    "Male",
+    "Prefer not to say"
+  ],
+  "education": [
+    "Diploma in veterinary medicine",
+    "High school",
+    "Master degree",
+    "Middle school",
+    "Psychology Graduate",
+    "University",
+    "graduated",
+    "work",
+    "خريج"
+  ],
+  "country": [
+    "Brazil",
+    "Canada",
+    "Egypt",
+    "Saudi Arabia",
+    "عربي"
+  ],
+  "usage_time": [
+    "2–4 hours",
+    "4–6 hours",
+    "Less than 2 hours",
+    "More than 6 hours"
+  ],
+  "platforms": [
+    "Facebook",
+    "Facebook;YouTube",
+    "Facebook;YouTube;Snapchat",
+    "Instagram",
+    "Instagram;Facebook",
+    "Instagram;Facebook;YouTube",
+    "Instagram;Facebook;YouTube;Snapchat",
+    "Instagram;Snapchat",
+    "Instagram;YouTube",
+    "Instagram;YouTube;Snapchat",
+    "TikTok",
+    "TikTok;Facebook",
+    "TikTok;Facebook;YouTube",
+    "TikTok;Instagram",
+    "TikTok;Instagram;Facebook",
+    "TikTok;Instagram;Facebook;Snapchat",
+    "TikTok;Instagram;Facebook;YouTube",
+    "TikTok;Instagram;Facebook;YouTube;Snapchat",
+    "TikTok;Instagram;Facebook;YouTube;X (Twitter)",
+    "TikTok;Instagram;Facebook;YouTube;X (Twitter);Snapchat",
+    "TikTok;Instagram;Snapchat",
+    "TikTok;Instagram;X (Twitter)",
+    "TikTok;Instagram;YouTube",
+    "TikTok;Instagram;YouTube;Snapchat",
+    "TikTok;YouTube",
+    "TikTok;YouTube;Snapchat",
+    "X (Twitter)",
+    "YouTube",
+    "YouTube;Snapchat"
+  ],
+  "main_purpose": [
+    "Education / تعليم",
+    "Entertainment / ترفيه",
+    "Entertainment and education",
+    "For my business",
+    "Mixed usages",
+    "News / أخبار",
+    "Social interaction / تواصل اجتماعي",
+    "الاخبار + التواصل الاجتماعي+ التعلم واللعب",
+    "تجنب الحديث مع البشر",
+    "ترفية +تعليم",
+    "ترفيه وتعليم",
+    "تعليم بس بيقلب  تضييع وقت",
+    "تعليم وترفيه",
+    "كل الخيارات اللي فوق",
+    "كلهم",
+    "مؤخراً تعليم واستفادة +اخبار",
+    "نسيان الواقع لوهله"
+  ],
+  "emotional_frequency": [
+    "Never / أبداً",
+    "Often / كثيراً",
+    "Rarely / نادراً",
+    "Sometimes / أحياناً",
+    "Very often / دائماً"
+  ],
+  "content_type": [
+    "Anxiety content / محتوى قلق",
+    "Neutral content / محايد",
+    "Sad content / محتوى حزين",
+    "Stress content / محتوى ضغط نفسي"
+  ],
+  "reaction": [
+    "No effect / لا تأثير",
+    "Positive feeling / تأثير إيجابي",
+    "Slight negative feeling / تأثير سلبي بسيط",
+    "Strong negative feeling / تأثير سلبي قوي"
+  ],
+  "disturbing_live": [
+    "No",
+    "Prefer not to say",
+    "Yes"
+  ],
+  "impact_after": [
+    "Long-term emotional impact / تأثير طويل",
+    "No impact / لا تأثير",
+    "Not sure / غير متأكد",
+    "Short-term mood change / تغيير مؤقت في المزاج"
+  ],
+  "self_assessed_mh": [
+    "No effect / لا تأثير",
+    "Slightly negative / سلبية قليلًا",
+    "Slightly positive / إيجابية قليلًا",
+    "Very negative / سلبية جدًا",
+    "Very positive / إيجابية جدًا"
+  ]
+}

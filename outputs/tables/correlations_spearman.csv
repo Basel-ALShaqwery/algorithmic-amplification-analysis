@@ -1,0 +1,11 @@
+﻿variable_1,variable_2,rho_spearman,p_value,n
+Algorithmic exposure proxy mean,Emotional-content frequency score,0.3450264124985178,4.164883043507372e-05,135
+Algorithmic exposure proxy mean,Daily usage-time score,0.1473834636605348,0.08803677520485174,135
+Algorithmic exposure proxy mean,Mental-health symptom-item mean,0.15129188191365156,0.0798419504798858,135
+Algorithmic exposure proxy mean,Social-media impact/behavior mean,0.20757798808104216,0.015701322476124154,135
+Emotional-content frequency score,Daily usage-time score,-0.034400558188711496,0.6920320909581782,135
+Emotional-content frequency score,Mental-health symptom-item mean,0.22415299128265628,0.008960738166751442,135
+Emotional-content frequency score,Social-media impact/behavior mean,0.2683286778977754,0.001651698768387455,135
+Daily usage-time score,Mental-health symptom-item mean,0.2895676223403134,0.0006580917308954392,135
+Daily usage-time score,Social-media impact/behavior mean,0.3855454312742536,3.878494003595966e-06,135
+Mental-health symptom-item mean,Social-media impact/behavior mean,0.6315264212653495,2.1757772182623397e-16,135

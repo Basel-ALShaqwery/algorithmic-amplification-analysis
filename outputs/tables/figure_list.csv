@@ -1,0 +1,6 @@
+﻿figure_number,title,variables,purpose,file_name
+1,Participant age and gender distributions,"age, gender",Describe the sample composition without inference.,figure_01_demographics.png
+2,Distributions of principal composite scores,"algorithmic_exposure_mean, mental_health_symptoms_mean, social_media_impact_mean",Show observed score distributions used in association analyses.,figure_02_composite_distributions.png
+3,Spearman correlation matrix,principal composite and ordinal scores,Display pairwise monotonic associations used in the correlation table.,figure_03_correlation_heatmap.png
+4,Mental-health symptom-item means across usage groups,"usage_time, mental_health_symptoms_mean",Visualize the non-parametric group comparison.,figure_04_usage_group_boxplot.png
+5,Hold-out ROC curves,high_symptom_endorsement and ML model probabilities,Compare discrimination on the fixed test set; not a clinical prediction model.,figure_05_ml_roc_curves.png

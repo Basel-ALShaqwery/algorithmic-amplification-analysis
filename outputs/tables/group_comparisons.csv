@@ -1,0 +1,4 @@
+﻿comparison,test,groups,n_total,test_statistic,p_value,effect_size_epsilon_squared,note,effect_size_rank_biserial
+Mental-health mean by daily usage time,Kruskal-Wallis H,4–6 hours | Less than 2 hours | 2–4 hours | More than 6 hours,135,11.849516850589422,0.007916837989117883,0.06755356374495743,No post-hoc tests run.,
+Mental-health mean by emotional-content frequency,Kruskal-Wallis H,Often / كثيراً | Sometimes / أحياناً | Very often / دائماً | Rarely / نادراً | Never / أبداً,135,11.293020514961986,0.023460941278439656,0.056100157807399895,No post-hoc tests run.,
+Mental-health mean by disturbing live-content exposure,Mann-Whitney U,Yes (n=52) vs No (n=66),118,1811.0,0.6075362458342644,,Prefer-not-to-say responses excluded; this is an association test.,-0.055361305361305346

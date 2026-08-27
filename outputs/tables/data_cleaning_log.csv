@@ -1,0 +1,18 @@
+﻿step,affected_n,variable,reason,method
+Header normalization,30,all columns,Leading/trailing whitespace in exported headers,strip whitespace; rename to stable analysis keys
+Blank-to-missing conversion,138,all columns,Empty cells represent missing responses,convert empty strings to NaN
+Drop unlabeled export artifact,1,unnamed_extra,Unlabelled column with 1 non-missing value(s) and 134 missing; not part of survey instrument,exclude from analytical dataset; retain raw source unchanged
+Numeric coercion,0,mh_low_interest,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,mh_sad,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,mh_anxious,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,mh_worry,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,mh_energy,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,mh_concentrate,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,algorithmic_match,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,algorithmic_adaptive,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,algorithmic_repeat,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,compare_online,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,stress,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,scroll_uncomfortable,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,sleep,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)
+Numeric coercion,0,reduce_fail,Convert response strings to numeric values,pandas.to_numeric(errors=coerce)

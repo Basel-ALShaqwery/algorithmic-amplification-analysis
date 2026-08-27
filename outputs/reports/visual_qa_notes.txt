@@ -1,0 +1,21 @@
+Visual QA checkpoint (figures 1–2):
+
+Figure 1 (figure_01_demographics.png) renders as a high-resolution two-panel bar chart with readable English titles, axis labels, and rotated category labels. Both panels are within the canvas and no text is clipped.
+
+Figure 2 (figure_02_composite_distributions.png) renders as a high-resolution three-panel histogram/KDE figure. Titles, axes, and score ranges are readable; the 0–3 mental-health scale and 1–5 proxy scales are visibly distinct. No clipping or rendering corruption observed.
+
+QA status: pass for figures 1–2. Continue checking figures 3–5.
+
+Visual QA checkpoint (figures 3–4):
+
+Figure 3 (figure_03_correlation_heatmap.png) renders with annotated coefficients, readable abbreviated labels, and a clear diverging color scale. The matrix is symmetric and legible at high resolution.
+
+Figure 4 (figure_04_usage_group_boxplot.png) renders the four usage categories in the intended order, with boxplots and jittered observations. The y-axis correctly indicates the 0–3 six-item mean; the title and category labels are readable and not clipped.
+
+QA status: pass for figures 3–4. Continue checking figure 5.
+
+Visual QA checkpoint (figure 5):
+
+Figure 5 (figure_05_ml_roc_curves.png) renders three labeled hold-out ROC curves with AUC values in the legend and a dashed chance line. Axes, title, legend, and curves are readable at high resolution; no clipping observed.
+
+QA status: pass for figure 5. All five generated figures passed visual inspection.

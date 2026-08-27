@@ -1,0 +1,31 @@
+﻿variable,dtype_as_read,n,missing_n,missing_pct,unique_nonmissing,constant,near_constant_95pct,top_value,top_value_n
+طابع زمني,string,135,0,0.0,135,False,False,2026/04/24 8:59:02 م غرينتش+3,1
+Age,string,135,0,0.0,5,False,False,15-17,68
+Gender,string,135,0,0.0,3,False,False,Female,78
+Education level,string,135,0,0.0,9,False,False,High school,81
+Country of residence,string,135,0,0.0,5,False,True,Egypt,130
+Daily usage time / وقت الاستخدام اليومي,string,135,0,0.0,4,False,False,4–6 hours,54
+Platforms used / المنصات المستخدمة,string,135,0,0.0,29,False,False,TikTok,16
+Main purpose / الهدف الأساسي,string,135,0,0.0,17,False,False,Entertainment / ترفيه,73
+Content matches my interests / المحتوى يناسب اهتماماتي,string,135,0,0.0,5,False,False,3,47
+Feed changes based on my activity / المحتوى يتغير حسب نشاطي,string,135,0,0.0,5,False,False,5,52
+I see repeated content patterns / أرى محتوى مكرر,string,135,0,0.0,5,False,False,3,45
+Frequency of emotional content / تكرار المحتوى العاطفي,string,135,0,0.0,5,False,False,Sometimes / أحياناً,66
+Type of content seen / نوع المحتوى,string,135,0,0.0,4,False,False,Neutral content / محايد,93
+Reaction after exposure / الشعور بعد المشاهدة,string,135,0,0.0,4,False,False,Slight negative feeling / تأثير سلبي بسيط,62
+Exposure to disturbing live content / التعرض لبث مباشر مزعج,string,135,0,0.0,3,False,False,No,66
+Impact after exposure / التأثير بعد المشاهدة,string,135,0,0.0,4,False,False,Short-term mood change / تغيير مؤقت في المزاج,68
+Low interest or pleasure / قلة الاهتمام أو المتعة,string,135,0,0.0,4,False,False,2,53
+Feeling sad or hopeless / الشعور بالحزن أو اليأس,string,135,0,0.0,4,False,False,1,46
+Feeling anxious or nervous / الشعور بالقلق أو التوتر,string,135,0,0.0,4,False,False,2,48
+Difficulty controlling worry / صعوبة التحكم في القلق,string,135,0,0.0,4,False,False,1,42
+Low energy / قلة الطاقة,string,135,0,0.0,4,False,False,3,50
+Difficulty concentrating / صعوبة التركيز,string,135,0,0.0,4,False,False,3,55
+I compare myself with others online / أقارن نفسي بالآخرين,string,135,0,0.0,5,False,False,1,36
+Social media increases my stress / السوشيال ميديا تزيد التوتر,string,135,0,0.0,5,False,False,4,37
+I scroll even when uncomfortable / أستمر في التصفح رغم الانزعاج,string,135,0,0.0,5,False,False,4,37
+Social media affects my sleep / تؤثر على نومي,string,135,1,0.7407407407407408,5,False,False,5,46
+I try to reduce usage but fail / أحاول تقليل الاستخدام ولا أنجح,string,135,1,0.7407407407407408,5,False,False,5,37
+How does social media affect your mental health / كيف تؤثر السوشيال ميديا على صحتك النفسية,string,135,1,0.7407407407407408,5,False,False,Slightly negative / سلبية قليلًا,58
+Suggestions to improve social media safety / اقتراحات لتحسين أمان السوشيال ميديا,string,135,1,0.7407407407407408,47,False,False,Limit screen time features / أدوات لتقليل وقت الاستخدام,18
+Unnamed: 29,string,135,134,99.25925925925925,1,True,True,4,1

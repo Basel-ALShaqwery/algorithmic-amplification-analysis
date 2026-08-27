@@ -1,0 +1,33 @@
+﻿variable,variable_type,meaning,possible_role,recommended_analysis
+timestamp,Timestamp/string,Submission timestamp,Audit metadata,Audit only
+age,Categorical ordered,Self-reported age category,Demographic,Frequency table; ordinal sensitivity analyses
+gender,Categorical,Self-reported gender,Demographic/confounder candidate,Frequency table; optional stratification
+education,Categorical/free text,Self-reported education level,Demographic/context,Frequency table; preserve free text
+country,Categorical/free text,Country of residence,Demographic/context,Frequency table; sample-scope audit
+usage_time,Categorical ordered,Daily social-media usage category,Usage exposure,Frequency table; Kruskal-Wallis; ordinal score
+platforms,Multi-response categorical,Platforms used,Usage context,Multi-response frequencies
+main_purpose,Categorical/free text,Main purpose of use,Usage context,Frequency table; preserve wording
+algorithmic_match,Ordinal 1–5,Content matches interests,Algorithmic-exposure proxy,Descriptives; reliability; Spearman; regression
+algorithmic_adaptive,Ordinal 1–5,Feed changes with activity,Algorithmic-exposure proxy,Descriptives; reliability; Spearman; regression
+algorithmic_repeat,Ordinal 1–5,Repeated content patterns,Algorithmic-exposure proxy,Descriptives; reliability; Spearman; regression
+emotional_frequency,Ordered categorical,Frequency of emotional content,Exposure characteristic,Frequency; ordinal associations; group comparison
+content_type,Categorical,Type of content seen,Exposure characteristic,Frequency table
+reaction,Categorical ordered/valenced,Reaction after exposure,Immediate self-report outcome/context,Frequency table only
+disturbing_live,Categorical,Exposure to disturbing live content,Exposure indicator,Frequency; Yes/No sensitivity test; regression indicator
+impact_after,Categorical ordered/uncertain,Reported impact after exposure,Exposure-related outcome/context,Frequency table only
+mh_low_interest,Ordinal 0–3,Low interest or pleasure item,Mental-health symptom indicator,Descriptive; composite item
+mh_sad,Ordinal 0–3,Sad or hopeless feeling item,Mental-health symptom indicator,Descriptive; composite item
+mh_anxious,Ordinal 0–3,Anxious or nervous feeling item,Mental-health symptom indicator,Descriptive; composite item
+mh_worry,Ordinal 0–3,Difficulty controlling worry item,Mental-health symptom indicator,Descriptive; composite item
+mh_energy,Ordinal 0–3,Low energy item,Mental-health symptom indicator,Descriptive; composite item
+mh_concentrate,Ordinal 0–3,Difficulty concentrating item,Mental-health symptom indicator,Descriptive; composite item
+compare_online,Ordinal 1–5,Comparison with others online,Social-media impact/behavior indicator,Descriptive; exploratory composite
+stress,Ordinal 1–5,Social media increases stress,Social-media impact/behavior indicator,Descriptive; exploratory composite
+scroll_uncomfortable,Ordinal 1–5,Scrolling despite discomfort,Social-media impact/behavior indicator,Descriptive; exploratory composite
+sleep,Ordinal 1–5,Social media affects sleep,Social-media impact/behavior indicator,Descriptive; exploratory composite
+reduce_fail,Ordinal 1–5,Attempts to reduce usage but fails,Social-media impact/behavior indicator,Descriptive; exploratory composite
+self_assessed_mh,Categorical valenced,Overall self-assessment of mental-health effect,Global self-report outcome,Frequency table only
+suggestions,Multi-response categorical,Suggested safety improvements,Policy/preference response,Multi-response frequencies
+algorithmic_exposure_mean,Composite mean,Mean of three algorithmic proxy items,Exploratory predictor proxy,Reliability; Spearman; regression
+mental_health_symptoms_mean,Composite mean,Mean of six 0–3 symptom items,Descriptive outcome proxy,Reliability; Spearman; groups; OLS
+social_media_impact_mean,Composite mean,Mean of five social-media impact/behavior items,Exploratory impact proxy,Reliability; Spearman

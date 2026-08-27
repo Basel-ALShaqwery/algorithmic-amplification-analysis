@@ -1,0 +1,2 @@
+﻿n,r_squared,adjusted_r_squared,f_statistic,f_p_value,aic,bic,breusch_pagan_lm_p,breusch_pagan_f_p,shapiro_wilk_p,inference
+118,0.18606670219545507,0.14973039425775214,5.1206826657914375,0.00028803435833801757,255.0691148032899,271.6932225500839,0.30493465679507603,0.3125224151917958,0.015599591701160027,HC3 heteroskedasticity-robust standard errors; observational association only.

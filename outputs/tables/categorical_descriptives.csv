@@ -1,0 +1,98 @@
+﻿variable,category,n,percentage
+age,15-17,68,50.37037037037037
+age,18-20,42,31.11111111111111
+age,21-24,12,8.88888888888889
+age,25-30,11,8.148148148148149
+age,Under 15,2,1.4814814814814816
+gender,Female,78,57.77777777777777
+gender,Male,56,41.48148148148148
+gender,Prefer not to say,1,0.7407407407407408
+education,High school,81,60.0
+education,University,41,30.37037037037037
+education,Middle school,7,5.185185185185185
+education,graduated,1,0.7407407407407408
+education,Master degree,1,0.7407407407407408
+education,Diploma in veterinary medicine,1,0.7407407407407408
+education,work,1,0.7407407407407408
+education,خريج,1,0.7407407407407408
+education,Psychology Graduate,1,0.7407407407407408
+country,Egypt,130,96.29629629629629
+country,Saudi Arabia,2,1.4814814814814816
+country,عربي,1,0.7407407407407408
+country,Canada,1,0.7407407407407408
+country,Brazil,1,0.7407407407407408
+usage_time,4–6 hours,54,40.0
+usage_time,2–4 hours,43,31.851851851851855
+usage_time,More than 6 hours,29,21.48148148148148
+usage_time,Less than 2 hours,9,6.666666666666667
+platforms,TikTok,16,11.851851851851853
+platforms,Instagram,16,11.851851851851853
+platforms,YouTube,15,11.11111111111111
+platforms,Facebook;YouTube,10,7.4074074074074066
+platforms,Facebook,8,5.9259259259259265
+platforms,Instagram;Facebook;YouTube,8,5.9259259259259265
+platforms,TikTok;Instagram,7,5.185185185185185
+platforms,TikTok;Instagram;YouTube,7,5.185185185185185
+platforms,TikTok;Instagram;YouTube;Snapchat,5,3.7037037037037033
+platforms,TikTok;Instagram;Facebook,5,3.7037037037037033
+platforms,Instagram;Facebook,5,3.7037037037037033
+platforms,TikTok;Instagram;Facebook;YouTube;Snapchat,4,2.9629629629629632
+platforms,TikTok;Instagram;Facebook;YouTube,4,2.9629629629629632
+platforms,TikTok;Instagram;Facebook;Snapchat,4,2.9629629629629632
+platforms,Instagram;YouTube;Snapchat,3,2.2222222222222223
+platforms,TikTok;Facebook,2,1.4814814814814816
+platforms,TikTok;YouTube,2,1.4814814814814816
+platforms,Instagram;YouTube,2,1.4814814814814816
+platforms,TikTok;Instagram;Snapchat,2,1.4814814814814816
+platforms,X (Twitter),1,0.7407407407407408
+platforms,Facebook;YouTube;Snapchat,1,0.7407407407407408
+platforms,TikTok;Instagram;Facebook;YouTube;X (Twitter);Snapchat,1,0.7407407407407408
+platforms,Instagram;Facebook;YouTube;Snapchat,1,0.7407407407407408
+platforms,TikTok;Instagram;Facebook;YouTube;X (Twitter),1,0.7407407407407408
+platforms,TikTok;YouTube;Snapchat,1,0.7407407407407408
+platforms,TikTok;Instagram;X (Twitter),1,0.7407407407407408
+platforms,TikTok;Facebook;YouTube,1,0.7407407407407408
+platforms,YouTube;Snapchat,1,0.7407407407407408
+platforms,Instagram;Snapchat,1,0.7407407407407408
+main_purpose,Entertainment / ترفيه,73,54.074074074074076
+main_purpose,Social interaction / تواصل اجتماعي,24,17.77777777777778
+main_purpose,Education / تعليم,21,15.555555555555555
+main_purpose,News / أخبار,4,2.9629629629629632
+main_purpose,Mixed usages,1,0.7407407407407408
+main_purpose,نسيان الواقع لوهله,1,0.7407407407407408
+main_purpose,كلهم,1,0.7407407407407408
+main_purpose,تعليم وترفيه,1,0.7407407407407408
+main_purpose,تعليم بس بيقلب  تضييع وقت,1,0.7407407407407408
+main_purpose,For my business,1,0.7407407407407408
+main_purpose,Entertainment and education,1,0.7407407407407408
+main_purpose,كل الخيارات اللي فوق,1,0.7407407407407408
+main_purpose,مؤخراً تعليم واستفادة +اخبار,1,0.7407407407407408
+main_purpose,ترفيه وتعليم,1,0.7407407407407408
+main_purpose,تجنب الحديث مع البشر,1,0.7407407407407408
+main_purpose,الاخبار + التواصل الاجتماعي+ التعلم واللعب,1,0.7407407407407408
+main_purpose,ترفية +تعليم,1,0.7407407407407408
+emotional_frequency,Sometimes / أحياناً,66,48.888888888888886
+emotional_frequency,Often / كثيراً,41,30.37037037037037
+emotional_frequency,Rarely / نادراً,18,13.333333333333334
+emotional_frequency,Very often / دائماً,5,3.7037037037037033
+emotional_frequency,Never / أبداً,5,3.7037037037037033
+content_type,Neutral content / محايد,93,68.88888888888889
+content_type,Sad content / محتوى حزين,21,15.555555555555555
+content_type,Stress content / محتوى ضغط نفسي,13,9.62962962962963
+content_type,Anxiety content / محتوى قلق,8,5.9259259259259265
+reaction,Slight negative feeling / تأثير سلبي بسيط,62,45.925925925925924
+reaction,No effect / لا تأثير,29,21.48148148148148
+reaction,Strong negative feeling / تأثير سلبي قوي,22,16.296296296296298
+reaction,Positive feeling / تأثير إيجابي,22,16.296296296296298
+disturbing_live,No,66,48.888888888888886
+disturbing_live,Yes,52,38.51851851851852
+disturbing_live,Prefer not to say,17,12.592592592592592
+impact_after,Short-term mood change / تغيير مؤقت في المزاج,68,50.37037037037037
+impact_after,No impact / لا تأثير,30,22.22222222222222
+impact_after,Not sure / غير متأكد,27,20.0
+impact_after,Long-term emotional impact / تأثير طويل,10,7.4074074074074066
+self_assessed_mh,Slightly negative / سلبية قليلًا,58,43.28358208955223
+self_assessed_mh,Slightly positive / إيجابية قليلًا,41,30.597014925373134
+self_assessed_mh,Very negative / سلبية جدًا,18,13.432835820895523
+self_assessed_mh,No effect / لا تأثير,15,11.194029850746269
+self_assessed_mh,Very positive / إيجابية جدًا,2,1.4925373134328357
